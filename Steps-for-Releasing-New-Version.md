@@ -6,12 +6,13 @@ Pre-release steps:
    * [`apply_license.sh`](https://github.com/JHUAPL-DTNMA/dtnma-tools/blob/main/apply_license.sh#L32)
    * [`docs/api/footer.html`](https://github.com/JHUAPL-DTNMA/dtnma-tools/blob/main/docs/api/footer.html#L26)
    * [`docs/api/header.tex`](https://github.com/JHUAPL-DTNMA/dtnma-tools/blob/main/docs/api/header.tex#L172)
-2. Ensure the license markings are all up-to-date using:
+1. Ensure that the spec version markings are accurate to the REFDM release in the `versionHandler()` function of [`nm_rest.c`](https://github.com/JHUAPL-DTNMA/dtnma-tools/blob/main/src/refdm/nm_rest.c) source.
+1. Ensure the license markings are all up-to-date using:
    ```sh
    ./apply_license.sh
    ```
    and if necessary commit the updates to the main branch.
-3. Verify that all issues and PRs targeting the associated milestone are completed or closed.
+1. Verify that all issues and PRs targeting the associated milestone are completed or closed.
 
 Release steps:
 

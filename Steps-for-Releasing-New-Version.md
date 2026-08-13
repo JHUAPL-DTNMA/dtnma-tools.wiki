@@ -2,6 +2,8 @@ When it is time to release a new version of reference tools (either a minor or m
 
 Pre-release steps:
 
+1. Ensure the source version markings are updated:
+   * The "sonar.projectVersion" field of [`sonar-project.properties`](https://github.com/JHUAPL-DTNMA/dtnma-tools/blob/main/sonar-project.properties#L6) has the correct value.
 1. If necessary, update the copyright year in the following files:
    * [`apply_license.sh`](https://github.com/JHUAPL-DTNMA/dtnma-tools/blob/main/apply_license.sh#L32)
    * [`docs/api/footer.html`](https://github.com/JHUAPL-DTNMA/dtnma-tools/blob/main/docs/api/footer.html#L26)
